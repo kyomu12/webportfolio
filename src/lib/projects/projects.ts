@@ -1,12 +1,17 @@
 import type { CasePageData, NextCaseLink, Project, ProjectLink } from './types';
 
+import { PROJECT_KINDS } from '@/constants/projectKinds';
 import { GENERATED_PROJECTS } from '@/content/generated';
 import { pluralize, toTwoDigits } from '@/lib/format';
 
 const WORK_FORMS = { one: 'работа', few: 'работы', many: 'работ' };
 
 export function getProjects(): Project[] {
-    return GENERATED_PROJECTS;
+    return [...GENERATED_PROJECTS].sort(
+        (first, second) =>
+            PROJECT_KINDS.indexOf(first.kind) - PROJECT_KINDS.indexOf(second.kind) ||
+            first.order - second.order
+    );
 }
 
 export function getSiteLink(project: Project): ProjectLink | undefined {
