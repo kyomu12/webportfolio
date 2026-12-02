@@ -22,7 +22,7 @@ stack:
     ]
 role: Fullstack
 year: '2026'
-cover: /projects/admin/schedule.png
+cover: /projects/admin/schedule.webp
 url: https://admin.kyomu.tech
 demo: { login: 'guest@example.com', password: 'flowsy-demo' }
 case:
@@ -57,11 +57,11 @@ case:
         - { value: '2', label: 'языка интерфейса' }
     gallery:
         [
-            /projects/admin/chat.png,
-            /projects/admin/schedule-week.png,
-            /projects/admin/orders.png,
-            /projects/admin/tasks.png,
-            /projects/admin/products.png,
-            /projects/admin/clients.png,
+            /projects/admin/chat.webp,
+            /projects/admin/schedule-week.webp,
+            /projects/admin/orders.webp,
+            /projects/admin/tasks.webp,
+            /projects/admin/products.webp,
+            /projects/admin/clients.webp,
         ]
 ---

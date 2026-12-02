@@ -1,16 +1,14 @@
-import type { FC } from 'react';
+import s from './ScrollRail.module.scss';
 
-import styles from './ScrollRail.module.scss';
-
-export const ScrollRail: FC = () => {
-    return (
-        <div
-            className={styles.rail}
-            aria-hidden="true"
-        >
-            <span>0</span>
-            <span className={styles.track} />
-            <span>100</span>
-        </div>
-    );
-};
+export const ScrollRail = () => (
+    <div
+        className={s.rail}
+        aria-hidden="true"
+    >
+        <span>00</span>
+        <span className={s.track}>
+            <span className={s.thumb} />
+        </span>
+        <span>100</span>
+    </div>
+);

@@ -1,4 +1,4 @@
-import type { FC } from 'react';
+import clsx from 'clsx';
 
 import { ArrowLink } from '@/components/ArrowLink';
 import { PROFILE } from '@/constants/profile';
@@ -6,9 +6,9 @@ import { PROFILE } from '@/constants/profile';
 import { HeroName } from './components/HeroName';
 import styles from './Hero.module.scss';
 
-export const Hero: FC = () => {
+export const Hero = () => {
     return (
-        <section className="container">
+        <section className={clsx('container', styles.hero)}>
             <div className={styles.meta}>
                 <span>Портфолио / {new Date().getFullYear()}</span>
                 <span>Frontend-разработка</span>

@@ -6,7 +6,7 @@ summary: 'Сайт студии дизайна интерьеров и архи�
 stack: [TypeScript, Swiper, WOW.js, Webpack]
 role: Frontend, редизайн
 year: '2024–2025'
-cover: /projects/tochka-design/cover.jpg
+cover: /projects/tochka-design/cover.webp
 url: https://tochka-design.ru/
 urlLabel: Открыть сайт
 ---

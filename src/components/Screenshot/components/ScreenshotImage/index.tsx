@@ -1,8 +1,7 @@
 'use client';
-
 import clsx from 'clsx';
 import Image from 'next/image';
-import { type FC, useState } from 'react';
+import { useState } from 'react';
 
 import styles from './ScreenshotImage.module.scss';
 
@@ -14,11 +13,10 @@ type PropsT = {
 
 type LoadState = 'loading' | 'loaded' | 'error';
 
-export const ScreenshotImage: FC<PropsT> = (props) => {
+export const ScreenshotImage = (props: PropsT) => {
     const { src, alt, sizes } = props;
     const [state, setState] = useState<LoadState>('loading');
 
-    // картинка из кэша могла загрузиться до гидрации, и onLoad для неё уже не придёт
     const checkComplete = (image: HTMLImageElement | null) => {
         if (image?.complete) setState(image.naturalWidth > 0 ? 'loaded' : 'error');
     };

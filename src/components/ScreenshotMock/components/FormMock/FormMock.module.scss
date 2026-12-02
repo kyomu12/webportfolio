@@ -22,7 +22,7 @@
 
     span:last-child {
         height: clamp(18px, 2vw, 28px);
-        border: 1px solid #34373d;
+        border: 1px solid var(--mock-line);
         border-radius: 3px;
         background: none;
     }

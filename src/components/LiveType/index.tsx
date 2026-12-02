@@ -1,10 +1,6 @@
 'use client';
-
-import type { FC } from 'react';
-
 import { useLiveType } from './hooks/useLiveType';
-
-export const LiveType: FC = () => {
+export const LiveType = () => {
     useLiveType();
 
     return null;

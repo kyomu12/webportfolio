@@ -1,10 +1,8 @@
-import type { FC } from 'react';
-
 import { PROFILE } from '@/constants/profile';
 
 import styles from './HeroName.module.scss';
 
-export const HeroName: FC = () => {
+export const HeroName = () => {
     return (
         <h1
             className={styles.name}

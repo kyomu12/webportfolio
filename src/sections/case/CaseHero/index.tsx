@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { ArrowLink } from '@/components/ArrowLink';
 import { DemoAccess } from '@/components/DemoAccess';
@@ -15,7 +14,7 @@ type PropsT = {
     caseStudy: CaseStudy;
 };
 
-export const CaseHero: FC<PropsT> = (props) => {
+export const CaseHero = (props: PropsT) => {
     const { number, project, caseStudy } = props;
     const siteLink = getSiteLink(project);
 

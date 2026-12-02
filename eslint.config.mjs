@@ -1,3 +1,4 @@
+import stylistic from '@stylistic/eslint-plugin';
 import { defineConfig, globalIgnores } from 'eslint/config';
 import nextVitals from 'eslint-config-next/core-web-vitals';
 import nextTs from 'eslint-config-next/typescript';
@@ -8,6 +9,9 @@ export default defineConfig([
     ...nextTs,
     prettier,
     {
+        plugins: {
+            '@stylistic': stylistic,
+        },
         rules: {
             curly: ['error', 'multi-line', 'consistent'],
             eqeqeq: ['error', 'always'],
@@ -19,11 +23,16 @@ export default defineConfig([
                     message: 'Без as: сужай тип через type guard или проверку.',
                 },
             ],
-            'padding-line-between-statements': [
+            '@stylistic/padding-line-between-statements': [
                 'warn',
                 { blankLine: 'always', prev: '*', next: 'return' },
-                { blankLine: 'always', prev: ['const', 'let'], next: '*' },
-                { blankLine: 'any', prev: ['const', 'let'], next: ['const', 'let'] },
+                { blankLine: 'always', prev: ['const', 'let', 'type', 'interface'], next: '*' },
+                {
+                    blankLine: 'any',
+                    prev: ['const', 'let', 'type', 'interface'],
+                    next: ['const', 'let', 'type', 'interface'],
+                },
+                { blankLine: 'always', prev: 'block-like', next: 'export' },
             ],
             '@typescript-eslint/consistent-type-definitions': ['error', 'type'],
             '@typescript-eslint/consistent-type-imports': 'error',

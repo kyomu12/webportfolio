@@ -1,16 +1,20 @@
-import type { FC } from 'react';
-
 import { Section } from '@/components/Section';
+import type { SectionId } from '@/constants/sections';
 import { getProjects } from '@/lib/projects';
 
 import { WorkCard } from './components/WorkCard';
 
-export const Works: FC = () => {
+type PropsT = {
+    id: SectionId;
+};
+
+export const Works = (props: PropsT) => {
+    const { id } = props;
     const projects = getProjects();
 
     return (
         <Section
-            id="works"
+            id={id}
             itemsCount={projects.length}
         >
             {projects.map((project, index) => (

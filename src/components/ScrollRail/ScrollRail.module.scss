@@ -1,39 +1,12 @@
-$track-height: min(38vh, 300px);
-
-@keyframes scroll-progress {
-    to {
-        translate: 0 $track-height;
-    }
+@property --scroll-p {
+    syntax: '<integer>';
+    inherits: true;
+    initial-value: 0;
 }
 
 .rail {
-    position: fixed;
-    right: clamp(8px, 1.1vw, 18px);
-    top: 50%;
-    z-index: 25;
-    translate: 0 -50%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 6px;
-    border-radius: 999px;
-    background: color-mix(in oklab, var(--color-background) 82%, transparent);
-    font: 500 9px/1 var(--font-mono);
-    letter-spacing: 0.06em;
-    color: var(--color-text-muted);
-    pointer-events: none;
-
-    @media (max-width: 700px) {
-        display: none;
-    }
-}
-
-.track {
-    position: relative;
-    width: 9px;
-    height: $track-height;
-    background:
+    --h: min(38vh, 300px);
+    --ticks:
         repeating-linear-gradient(
                 color-mix(in oklab, var(--color-text) 45%, transparent) 0 1px,
                 transparent 1px 8px
@@ -45,15 +18,83 @@ $track-height: min(38vh, 300px);
             )
             0 0 / 9px 100% no-repeat;
 
-    &::after {
+    position: fixed;
+    right: clamp(8px, 1.1vw, 18px);
+    top: 50%;
+    translate: 0 -50%;
+    z-index: 25;
+    display: grid;
+    justify-items: center;
+    gap: 10px;
+    padding: 12px 7px;
+    border-radius: 99px;
+    background: color-mix(in oklab, var(--color-background) 72%, transparent);
+    backdrop-filter: blur(6px);
+    font: 500 9px/1 var(--font-mono);
+    letter-spacing: 0.06em;
+    color: var(--color-text-muted);
+    pointer-events: none;
+
+    @media (width <= 700px) {
+        display: none;
+    }
+}
+
+.track {
+    position: relative;
+    width: 9px;
+    height: var(--h);
+    background: var(--ticks);
+
+    &::before {
         content: '';
         position: absolute;
-        top: 0;
-        left: -4px;
-        width: 17px;
-        height: 2px;
+        inset: 0;
         background: var(--color-accent);
-        animation: scroll-progress linear both;
+        mask: var(--ticks);
+        clip-path: inset(0 0 calc(100% - var(--scroll-p) * 1%) 0);
+    }
+}
+
+.thumb {
+    position: absolute;
+    top: 0;
+    left: -4px;
+    width: 17px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--color-accent);
+    box-shadow: 0 0 8px var(--color-accent);
+    counter-reset: scroll-p var(--scroll-p);
+
+    &::after {
+        content: counter(scroll-p, decimal-leading-zero);
+        position: absolute;
+        right: calc(100% + 8px);
+        top: 50%;
+        translate: 0 -50%;
+        color: var(--color-accent);
+    }
+}
+
+@supports (animation-timeline: scroll()) {
+    .rail {
+        animation: count 1s linear both;
         animation-timeline: scroll(root);
+    }
+    .thumb {
+        animation: slide 1s linear both;
+        animation-timeline: scroll(root);
+    }
+}
+
+@keyframes slide {
+    to {
+        translate: 0 calc(var(--h) - 100%);
+    }
+}
+@keyframes count {
+    to {
+        --scroll-p: 100;
     }
 }

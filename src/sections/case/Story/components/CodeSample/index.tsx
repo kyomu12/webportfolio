@@ -1,4 +1,4 @@
-import { Fragment, type FC } from 'react';
+import { Fragment } from 'react';
 
 import { tokenizeCode } from '../../lib/tokenizeCode';
 
@@ -9,7 +9,7 @@ type PropsT = {
     caption?: string;
 };
 
-export const CodeSample: FC<PropsT> = (props) => {
+export const CodeSample = (props: PropsT) => {
     const { source, caption } = props;
 
     return (

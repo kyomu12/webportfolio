@@ -1,5 +1,3 @@
-import type { FC } from 'react';
-
 import { Footer } from '@/components/Footer';
 import { Icon } from '@/components/Icon';
 import { LiveLetters } from '@/components/LiveLetters';
@@ -8,7 +6,7 @@ import { CONTACTS } from '@/constants/contacts';
 
 import styles from './Contact.module.scss';
 
-export const Contact: FC = () => {
+export const Contact = () => {
     return (
         <Section
             id="contact"

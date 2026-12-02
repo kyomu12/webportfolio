@@ -6,7 +6,7 @@ summary: 'Магазин товаров для уборки от произво�
 stack: [TypeScript, React, Zustand, React Hook Form, i18next, PHP, Yii2]
 role: Frontend
 year: '2023–2024'
-cover: shop
+cover: /projects/zetter/cover.webp
 url: https://zetter.ru
 urlLabel: Открыть сайт
 ---

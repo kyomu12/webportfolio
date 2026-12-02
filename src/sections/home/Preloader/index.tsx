@@ -1,14 +1,11 @@
 'use client';
-
-import type { FC } from 'react';
-
 import { PROFILE } from '@/constants/profile';
 
 import { useSkipSeenIntro } from './hooks/useSkipSeenIntro';
 import { rememberIntroSeen } from './lib/intro';
 import styles from './Preloader.module.scss';
 
-export const Preloader: FC = () => {
+export const Preloader = () => {
     useSkipSeenIntro();
 
     return (

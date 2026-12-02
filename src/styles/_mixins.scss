@@ -17,33 +17,11 @@
     }
 }
 
-@mixin keyframes($name) {
-    @if $name == fade-up {
-        @keyframes fade-up {
-            from {
-                opacity: 0;
-                translate: 0 16px;
-            }
-        }
-    } @else if $name == title-in {
-        @keyframes title-in {
-            from {
-                clip-path: inset(0 0 100% 0);
-                translate: 0 35%;
-            }
-
-            to {
-                clip-path: inset(-30% -5% -25% -5%);
-            }
-        }
-    } @else if $name == word-in {
-        @keyframes word-in {
-            from {
-                opacity: 0;
-                translate: 0 45%;
-            }
-        }
-    }
+@mixin accent-dot($size: 8px) {
+    content: '';
+    width: $size;
+    height: $size;
+    background: var(--color-accent);
 }
 
 @mixin dark-theme {

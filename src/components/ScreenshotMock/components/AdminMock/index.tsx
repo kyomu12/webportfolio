@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { SkeletonLines } from '../SkeletonLines';
 import { SkeletonTable } from '../SkeletonTable';
@@ -10,7 +9,7 @@ type PropsT = {
     fullWidth: boolean;
 };
 
-export const AdminMock: FC<PropsT> = (props) => {
+export const AdminMock = (props: PropsT) => {
     const { fullWidth } = props;
 
     return (

@@ -25,12 +25,13 @@
         content: '';
         position: absolute;
         inset: 0;
-        background: linear-gradient(90deg, transparent, rgba(236, 237, 234, 0.08), transparent);
+        background: linear-gradient(
+            90deg,
+            transparent,
+            color-mix(in oklab, var(--mock-text) 8%, transparent),
+            transparent
+        );
         animation: screenshot-shimmer 1.4s ease-in-out infinite;
-
-        @media (prefers-reduced-motion: reduce) {
-            animation: none;
-        }
     }
 }
 

@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { SkeletonLines } from '../SkeletonLines';
 
@@ -12,7 +11,7 @@ type PropsT = {
     withHeader?: boolean;
 };
 
-export const SkeletonTable: FC<PropsT> = (props) => {
+export const SkeletonTable = (props: PropsT) => {
     const { rows, columns, highlightedRow, withHeader = false } = props;
 
     return (

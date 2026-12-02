@@ -1,11 +1,9 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { SkeletonLines } from '../SkeletonLines';
 
 import styles from './FormMock.module.scss';
-
-export const FormMock: FC = () => {
+export const FormMock = () => {
     return (
         <div className={styles.form}>
             <div className={styles.field}>

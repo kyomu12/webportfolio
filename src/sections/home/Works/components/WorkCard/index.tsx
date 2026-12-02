@@ -1,5 +1,3 @@
-import type { FC } from 'react';
-
 import { ArrowLink } from '@/components/ArrowLink';
 import { DemoAccess } from '@/components/DemoAccess';
 import { Screenshot } from '@/components/Screenshot';
@@ -14,7 +12,7 @@ type PropsT = {
     number: number;
 };
 
-export const WorkCard: FC<PropsT> = (props) => {
+export const WorkCard = (props: PropsT) => {
     const { project, number } = props;
     const links = getProjectLinks(project);
 

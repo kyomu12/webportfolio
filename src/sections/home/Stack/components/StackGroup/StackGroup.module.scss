@@ -1,7 +1,5 @@
 @use '@/styles/mixins' as *;
 
-@include keyframes(word-in);
-
 .group {
     display: flex;
     flex-direction: column;

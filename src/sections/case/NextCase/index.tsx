@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import type { FC } from 'react';
 
 import { Footer } from '@/components/Footer';
 import { Icon } from '@/components/Icon';
@@ -12,7 +11,7 @@ type PropsT = {
     link: NextCaseLink;
 };
 
-export const NextCase: FC<PropsT> = (props) => {
+export const NextCase = (props: PropsT) => {
     const { link } = props;
 
     return (

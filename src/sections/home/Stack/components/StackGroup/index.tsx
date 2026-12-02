@@ -1,5 +1,3 @@
-import type { FC } from 'react';
-
 import styles from './StackGroup.module.scss';
 
 type PropsT = {
@@ -7,7 +5,7 @@ type PropsT = {
     technologies: string[];
 };
 
-export const StackGroup: FC<PropsT> = (props) => {
+export const StackGroup = (props: PropsT) => {
     const { title, technologies } = props;
 
     return (

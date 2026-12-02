@@ -39,7 +39,7 @@
         &:last-child {
             width: 68%;
             height: 15px;
-            background: #ecedea;
+            background: var(--mock-text);
         }
     }
 }
@@ -63,7 +63,7 @@
         }
 
         &:nth-child(11) {
-            background: #ecedea;
+            background: var(--mock-text);
         }
 
         &:nth-child(12) {

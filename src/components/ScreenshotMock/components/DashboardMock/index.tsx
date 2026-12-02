@@ -1,10 +1,7 @@
-import type { FC } from 'react';
-
 import { SkeletonLines } from '../SkeletonLines';
 
 import styles from './DashboardMock.module.scss';
-
-export const DashboardMock: FC = () => {
+export const DashboardMock = () => {
     return (
         <div className={styles.dashboard}>
             <div className={styles.metrics}>

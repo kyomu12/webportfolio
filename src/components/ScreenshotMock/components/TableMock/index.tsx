@@ -1,10 +1,7 @@
-import type { FC } from 'react';
-
 import { SkeletonTable } from '../SkeletonTable';
 
 import styles from './TableMock.module.scss';
-
-export const TableMock: FC = () => {
+export const TableMock = () => {
     return (
         <div className={styles.table}>
             <SkeletonTable

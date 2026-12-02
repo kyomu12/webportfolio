@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { Screenshot } from '@/components/Screenshot';
 import type { Screen } from '@/lib/projects';
@@ -11,7 +10,7 @@ type PropsT = {
     screens: Screen[];
 };
 
-export const Gallery: FC<PropsT> = (props) => {
+export const Gallery = (props: PropsT) => {
     const { projectTitle, screens } = props;
 
     if (screens.length === 0) return null;

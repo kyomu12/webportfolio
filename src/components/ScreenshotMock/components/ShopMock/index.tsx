@@ -1,13 +1,11 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { SkeletonLines } from '../SkeletonLines';
 
 import styles from './ShopMock.module.scss';
-
 const PRODUCTS_COUNT = 6;
 
-export const ShopMock: FC = () => {
+export const ShopMock = () => {
     return (
         <div className={styles.shop}>
             <div className={styles.header}>

@@ -1,5 +1,5 @@
 import clsx from 'clsx';
-import type { FC, ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { LiveLetters } from '@/components/LiveLetters';
 import { SECTIONS, type SectionId } from '@/constants/sections';
@@ -14,7 +14,7 @@ type PropsT = {
     children: ReactNode;
 };
 
-export const Section: FC<PropsT> = (props) => {
+export const Section = (props: PropsT) => {
     const { id, itemsCount, className, children } = props;
     const index = SECTIONS.findIndex((section) => section.id === id);
 

@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { Logo } from '@/components/Logo';
 import { ThemeToggle } from '@/components/ThemeToggle';
@@ -7,8 +6,7 @@ import { SECTIONS } from '@/constants/sections';
 import { toTwoDigits } from '@/lib/format';
 
 import styles from './Header.module.scss';
-
-export const Header: FC = () => {
+export const Header = () => {
     return (
         <header
             id="top"

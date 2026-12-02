@@ -1,6 +1,5 @@
 import clsx from 'clsx';
 import Link from 'next/link';
-import type { FC } from 'react';
 
 import { PROFILE } from '@/constants/profile';
 
@@ -12,7 +11,7 @@ type PropsT = {
     className?: string;
 };
 
-export const Footer: FC<PropsT> = (props) => {
+export const Footer = (props: PropsT) => {
     const { linkHref, linkLabel, className } = props;
 
     return (

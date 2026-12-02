@@ -10,6 +10,13 @@
 }
 
 .screenshot {
+    --mock-deep: #1b1d21;
+    --mock-card: #1e2024;
+    --mock-raised: #2a2d32;
+    --mock-line: #34373d;
+    --mock-text: #ecedea;
+    --mock-ink: #0d0e10;
+
     position: relative;
     display: grid;
     grid-template: minmax(0, 1fr) / minmax(0, 1fr);
@@ -19,13 +26,13 @@
     border-radius: 6px;
     overflow: hidden;
     background: var(--color-screen);
-    color: #ecedea;
-    box-shadow: inset 0 0 0 1px light-dark(transparent, rgba(236, 237, 234, 0.1));
+    color: var(--mock-text);
+    box-shadow: inset 0 0 0 1px
+        light-dark(transparent, color-mix(in oklab, var(--mock-text) 10%, transparent));
 
     @supports (animation-timeline: view()) {
         animation: screenshot-in linear both;
         animation-timeline: view();
-        animation-range: entry 0% cover 35%;
     }
 }
 
@@ -42,5 +49,5 @@
 
 .dashboard {
     background: var(--color-accent);
-    color: #0d0e10;
+    color: var(--mock-ink);
 }

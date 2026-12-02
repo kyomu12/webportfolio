@@ -1,11 +1,7 @@
 'use client';
-
-import type { FC } from 'react';
-
 import { useTheme } from './hooks/useTheme';
 import styles from './ThemeToggle.module.scss';
-
-export const ThemeToggle: FC = () => {
+export const ThemeToggle = () => {
     const { isDark, toggleTheme } = useTheme();
 
     return (

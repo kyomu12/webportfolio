@@ -1,11 +1,9 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { SkeletonLines } from '../SkeletonLines';
 
 import styles from './FeedMock.module.scss';
-
-export const FeedMock: FC = () => {
+export const FeedMock = () => {
     return (
         <div className={styles.feed}>
             <div className={styles.phone}>

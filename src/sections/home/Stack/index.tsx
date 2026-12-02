@@ -1,5 +1,3 @@
-import type { FC } from 'react';
-
 import { LiveWord } from '@/components/LiveWord';
 import { Section } from '@/components/Section';
 import { CORE_STACK, LEARNING_NOW, STACK_COUNT, STACK_GROUPS } from '@/constants/stack';
@@ -7,7 +5,7 @@ import { CORE_STACK, LEARNING_NOW, STACK_COUNT, STACK_GROUPS } from '@/constants
 import { StackGroup } from './components/StackGroup';
 import styles from './Stack.module.scss';
 
-export const Stack: FC = () => {
+export const Stack = () => {
     return (
         <Section
             id="stack"

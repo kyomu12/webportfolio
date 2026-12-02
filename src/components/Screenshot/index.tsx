@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { ScreenshotMock } from '@/components/ScreenshotMock';
 import type { Screen } from '@/lib/projects';
@@ -14,7 +13,7 @@ type PropsT = {
     className?: string;
 };
 
-export const Screenshot: FC<PropsT> = (props) => {
+export const Screenshot = (props: PropsT) => {
     const { screen, alt, fullWidth = false, className } = props;
     const isMock = screen.type === 'mock';
 

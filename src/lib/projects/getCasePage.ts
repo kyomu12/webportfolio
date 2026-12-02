@@ -8,11 +8,13 @@ export function getCasePage(slug: string): CasePageData | undefined {
 
     if (!project?.case) return undefined;
 
+    const kindProjects = projects.filter((item) => item.kind === project.kind);
+
     return {
         project,
         caseStudy: project.case,
-        number: projects.indexOf(project) + 1,
-        worksCount: projects.length,
+        number: kindProjects.indexOf(project) + 1,
+        worksCount: kindProjects.length,
         nextLink: getNextCaseLink(project, projects),
     };
 }

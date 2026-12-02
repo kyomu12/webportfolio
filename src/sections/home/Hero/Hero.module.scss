@@ -1,7 +1,5 @@
 @use '@/styles/mixins' as *;
 
-@include keyframes(fade-up);
-
 .meta {
     display: flex;
     flex-wrap: wrap;
@@ -15,12 +13,10 @@
 }
 
 .bottom {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr));
+    display: flex;
     gap: 28px clamp(24px, 4vw, 64px);
-    align-items: start;
+    justify-content: space-between;
     margin-top: clamp(32px, 4vw, 56px);
-    padding-bottom: clamp(56px, 7vw, 104px);
     @include fade-up(1s, 0.8s);
 }
 

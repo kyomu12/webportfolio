@@ -1,4 +1,4 @@
-import type { FC } from 'react';
+import type { ComponentType } from 'react';
 
 import type { MockName } from '@/constants/mocks';
 
@@ -14,7 +14,7 @@ type MockScreenProps = {
     fullWidth: boolean;
 };
 
-export const MOCK_SCREENS: Record<MockName, FC<MockScreenProps>> = {
+export const MOCK_SCREENS: Record<MockName, ComponentType<MockScreenProps>> = {
     admin: AdminMock,
     feed: FeedMock,
     dashboard: DashboardMock,

@@ -1,6 +1,5 @@
 import clsx from 'clsx';
 import Link from 'next/link';
-import type { FC } from 'react';
 
 import { Icon } from '@/components/Icon';
 import { Logo } from '@/components/Logo';
@@ -14,14 +13,14 @@ type PropsT = {
     worksCount: number;
 };
 
-export const CaseHeader: FC<PropsT> = (props) => {
+export const CaseHeader = (props: PropsT) => {
     const { number, worksCount } = props;
 
     return (
         <header className={clsx('container', styles.header)}>
             <Link
                 className={styles.back}
-                href="/#works"
+                href="/#works-commercial"
             >
                 <Icon name="arrowLeft" />
                 Все работы

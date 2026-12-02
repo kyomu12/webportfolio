@@ -1,6 +1,6 @@
 import clsx from 'clsx';
 import Link from 'next/link';
-import type { FC, ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { Icon } from '@/components/Icon';
 import type { IconName } from '@/components/Icon/constants';
@@ -15,7 +15,7 @@ type PropsT = {
     children: ReactNode;
 };
 
-export const ArrowLink: FC<PropsT> = (props) => {
+export const ArrowLink = (props: PropsT) => {
     const { href, icon = 'arrowRight', external = false, className, children } = props;
 
     return (

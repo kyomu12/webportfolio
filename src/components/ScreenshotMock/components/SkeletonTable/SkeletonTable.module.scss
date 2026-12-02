@@ -5,7 +5,7 @@
     gap: 4px;
     padding: 10px 12px;
     border-radius: 4px;
-    background: #1b1d21;
+    background: var(--mock-deep);
 }
 
 .row {
@@ -16,7 +16,7 @@
     gap: 12px;
     align-items: center;
     padding: 9px 6px;
-    border-bottom: 1px solid #272a2f;
+    border-bottom: 1px solid var(--mock-line);
 
     span:last-child {
         width: 60%;
@@ -32,7 +32,7 @@
 
 .header span {
     height: 5px;
-    background: #2b2e33;
+    background: var(--mock-line);
 }
 
 .highlighted {

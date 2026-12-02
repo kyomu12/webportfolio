@@ -15,7 +15,7 @@
 .sidebar,
 .toolbar {
     border-radius: 4px;
-    background: #1b1d21;
+    background: var(--mock-deep);
 }
 
 .sidebar {
@@ -26,7 +26,7 @@
 
     span {
         height: 7px;
-        background: #34373d;
+        background: var(--mock-line);
 
         $widths: 62% 100% 80% 70% 88% 64%;
         @for $i from 1 through list.length($widths) {
@@ -59,12 +59,12 @@
     span {
         width: 32%;
         height: 9px;
-        background: #34373d;
+        background: var(--mock-line);
 
         &:last-child {
             width: 14%;
             height: 14px;
-            background: #ecedea;
+            background: var(--mock-text);
         }
     }
 }

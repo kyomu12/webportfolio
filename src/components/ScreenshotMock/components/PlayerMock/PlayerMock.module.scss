@@ -11,7 +11,7 @@
     display: grid;
     place-items: center;
     border-radius: clamp(6px, 0.8vw, 12px);
-    background: #1e2024;
+    background: var(--mock-card);
 }
 
 .play {
@@ -29,7 +29,7 @@
         height: 38%;
         margin: auto;
         translate: 10% 0;
-        background: #0d0e10;
+        background: var(--mock-ink);
         clip-path: polygon(0 0, 100% 50%, 0 100%);
     }
 }
@@ -39,7 +39,7 @@
     inset: auto clamp(8px, 1.2vw, 16px) clamp(8px, 1.2vw, 16px);
     height: 4px;
     border-radius: 2px;
-    background: rgba(236, 237, 234, 0.18);
+    background: color-mix(in oklab, var(--mock-text) 18%, transparent);
 }
 
 .progress {
@@ -65,7 +65,7 @@
     min-height: 0;
     padding: clamp(5px, 0.6vw, 8px);
     border-radius: clamp(5px, 0.6vw, 8px);
-    background: #1e2024;
+    background: var(--mock-card);
 
     &:first-child {
         box-shadow: inset 0 0 0 1px var(--color-accent);
@@ -76,7 +76,7 @@
     height: 100%;
     aspect-ratio: 16 / 10;
     border-radius: 4px;
-    background: #2a2d32;
+    background: var(--mock-raised);
 }
 
 .lines {

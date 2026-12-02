@@ -1,5 +1,4 @@
 import { notFound } from 'next/navigation';
-import type { FC } from 'react';
 
 import { Screenshot } from '@/components/Screenshot';
 import { getCasePage } from '@/lib/projects';
@@ -8,13 +7,12 @@ import { CaseHero } from '@/sections/case/CaseHero';
 import { Gallery } from '@/sections/case/Gallery';
 import { NextCase } from '@/sections/case/NextCase';
 import { Story } from '@/sections/case/Story';
-
 export { generateMetadata } from './lib/generateMetadata';
 export { generateStaticParams } from './lib/generateStaticParams';
 
 export const dynamicParams = false;
 
-const CasePage: FC<PageProps<'/cases/[slug]'>> = async (props) => {
+const CasePage = async (props: PageProps<'/cases/[slug]'>) => {
     const { slug } = await props.params;
     const pageData = getCasePage(slug);
 

@@ -1,5 +1,3 @@
-import type { FC } from 'react';
-
 import type { LivePreset } from '@/components/LiveType/types';
 
 type PropsT = {
@@ -7,7 +5,7 @@ type PropsT = {
     preset: Extract<LivePreset, 'title' | 'cta'>;
 };
 
-export const LiveLetters: FC<PropsT> = (props) => {
+export const LiveLetters = (props: PropsT) => {
     const { text, preset } = props;
 
     return [...text].map((letter, index) => (

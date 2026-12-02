@@ -25,7 +25,7 @@
     gap: 6px;
     padding: 10px;
     border-radius: clamp(6px, 0.8vw, 12px);
-    background: #1e2024;
+    background: var(--mock-card);
 
     span {
         height: 5px;
@@ -40,11 +40,11 @@
     background: var(--color-accent);
 
     span {
-        background: rgba(13, 14, 16, 0.35);
+        background: color-mix(in oklab, var(--mock-ink) 35%, transparent);
     }
 }
 
 .large {
     flex: 2.4;
-    background: #2a2d32;
+    background: var(--mock-raised);
 }

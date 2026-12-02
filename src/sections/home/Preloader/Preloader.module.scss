@@ -68,6 +68,7 @@
 }
 
 .percent {
+    will-change: auto;
     font: 400 clamp(96px, 24vw, 380px) / 0.8 var(--font-display);
     letter-spacing: -0.05em;
     counter-reset: percent var(--preloader-percent);

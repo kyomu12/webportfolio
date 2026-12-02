@@ -1,5 +1,3 @@
-import type { FC } from 'react';
-
 import { Approach } from '@/sections/home/Approach';
 import { Contact } from '@/sections/home/Contact';
 import { Experience } from '@/sections/home/Experience';
@@ -9,14 +7,14 @@ import { Preloader } from '@/sections/home/Preloader';
 import { Stack } from '@/sections/home/Stack';
 import { Works } from '@/sections/home/Works';
 
-const HomePage: FC = () => {
+const HomePage = () => {
     return (
         <>
             <Preloader />
             <Header />
             <main>
                 <Hero />
-                <Works />
+                <Works id="projects" />
                 <Experience />
                 <Approach />
                 <Stack />

@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import type { DemoAccess as DemoAccessData } from '@/lib/projects';
 
@@ -10,7 +9,7 @@ type PropsT = {
     className?: string;
 };
 
-export const DemoAccess: FC<PropsT> = (props) => {
+export const DemoAccess = (props: PropsT) => {
     const { demo, className } = props;
 
     return (

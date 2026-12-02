@@ -1,12 +1,10 @@
-import type { FC } from 'react';
-
 import { LiveWord } from '@/components/LiveWord';
 import { Section } from '@/components/Section';
 import { EXPERIENCE } from '@/constants/experience';
 
 import styles from './Experience.module.scss';
 
-export const Experience: FC = () => {
+export const Experience = () => {
     return (
         <Section
             id="experience"

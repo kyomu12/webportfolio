@@ -6,7 +6,7 @@ summary: 'Сайт производителя оборудования для с
 stack: [TypeScript, GSAP, Swiper, Webpack]
 role: Frontend, редизайн
 year: '2025–2026'
-cover: /projects/black-unicorn/cover.jpg
+cover: /projects/black-unicorn/cover.webp
 url: https://black-unicorn.ru/
 urlLabel: Открыть сайт
 ---

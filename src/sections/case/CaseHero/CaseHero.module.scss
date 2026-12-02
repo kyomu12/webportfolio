@@ -1,7 +1,5 @@
 @use '@/styles/mixins' as *;
 
-@include keyframes(fade-up);
-
 @keyframes title-inflate {
     from {
         font-weight: 200;
@@ -34,10 +32,7 @@
         color: var(--color-text);
 
         &::before {
-            content: '';
-            width: 8px;
-            height: 8px;
-            background: var(--color-accent);
+            @include accent-dot;
         }
     }
 }

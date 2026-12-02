@@ -1,12 +1,10 @@
-import type { FC } from 'react';
-
 import styles from './SkeletonLines.module.scss';
 
 type PropsT = {
     count: number;
 };
 
-export const SkeletonLines: FC<PropsT> = (props) => {
+export const SkeletonLines = (props: PropsT) => {
     const { count } = props;
 
     return Array.from({ length: count }, (_, index) => (

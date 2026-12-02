@@ -6,7 +6,7 @@ summary: 'Магазин уличного бренда ERROR: вещи вися�
 stack: [TypeScript, Next.js, React, Sass, React Hook Form]
 role: Frontend
 year: '2026'
-cover: /projects/error-brand/wall.png
+cover: /projects/error-brand/wall.webp
 url: https://brand.kyomu.tech
 case:
     period: '2026'
@@ -49,8 +49,8 @@ case:
         - { value: '18', label: 'общих компонентов' }
     gallery:
         [
-            /projects/error-brand/sheet.png,
-            /projects/error-brand/list.png,
-            /projects/error-brand/product.png,
+            /projects/error-brand/sheet.webp,
+            /projects/error-brand/list.webp,
+            /projects/error-brand/product.webp,
         ]
 ---

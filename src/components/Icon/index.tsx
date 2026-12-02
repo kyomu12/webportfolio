@@ -1,5 +1,3 @@
-import type { FC } from 'react';
-
 import { ICON_PATHS, type IconName } from './constants';
 
 type PropsT = {
@@ -7,7 +5,7 @@ type PropsT = {
     size?: number;
 };
 
-export const Icon: FC<PropsT> = (props) => {
+export const Icon = (props: PropsT) => {
     const { name, size = 18 } = props;
 
     return (

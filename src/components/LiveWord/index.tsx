@@ -1,5 +1,3 @@
-import type { FC } from 'react';
-
 import type { LivePreset } from '@/components/LiveType/types';
 
 import styles from './LiveWord.module.scss';
@@ -9,7 +7,7 @@ type PropsT = {
     preset: Extract<LivePreset, 'word' | 'year'>;
 };
 
-export const LiveWord: FC<PropsT> = (props) => {
+export const LiveWord = (props: PropsT) => {
     const { text, preset } = props;
 
     return (

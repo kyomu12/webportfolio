@@ -1,4 +1,4 @@
-import type { FC, ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { toTwoDigits } from '@/lib/format';
 
@@ -10,7 +10,7 @@ type PropsT = {
     children: ReactNode;
 };
 
-export const Chapter: FC<PropsT> = (props) => {
+export const Chapter = (props: PropsT) => {
     const { number, title, children } = props;
 
     return (

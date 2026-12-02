@@ -72,10 +72,7 @@
     @include caption(11px, 500);
 
     &::before {
-        content: '';
-        width: 6px;
-        height: 6px;
-        background: var(--color-accent);
+        @include accent-dot(6px);
     }
 }
 

@@ -1,7 +1,5 @@
 @use '@/styles/mixins' as *;
 
-@include keyframes(fade-up);
-
 .header {
     display: flex;
     align-items: center;

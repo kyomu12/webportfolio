@@ -12,7 +12,7 @@
     gap: clamp(8px, 1.2vw, 16px);
     padding: clamp(6px, 0.8vw, 10px) clamp(8px, 1vw, 14px);
     border-radius: clamp(6px, 0.8vw, 10px);
-    background: #1e2024;
+    background: var(--mock-card);
 }
 
 .logo {
@@ -26,14 +26,14 @@
     flex: 1;
     height: clamp(10px, 1.4vw, 18px);
     border-radius: 999px;
-    background: #2a2d32;
+    background: var(--mock-raised);
 }
 
 .cart {
     width: clamp(10px, 1.4vw, 18px);
     aspect-ratio: 1;
     border-radius: 4px;
-    background: #ecedea;
+    background: var(--mock-text);
 }
 
 .grid {
@@ -51,13 +51,13 @@
     min-height: 0;
     padding: clamp(5px, 0.6vw, 8px);
     border-radius: clamp(6px, 0.8vw, 10px);
-    background: #1e2024;
+    background: var(--mock-card);
 }
 
 .photo {
     flex: 1;
     border-radius: clamp(4px, 0.5vw, 6px);
-    background: #2a2d32;
+    background: var(--mock-raised);
 }
 
 .accent {

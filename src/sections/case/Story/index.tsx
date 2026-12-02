@@ -1,5 +1,4 @@
 import clsx from 'clsx';
-import type { FC } from 'react';
 
 import { toTwoDigits } from '@/lib/format';
 import type { CaseStudy } from '@/lib/projects';
@@ -12,7 +11,7 @@ type PropsT = {
     caseStudy: CaseStudy;
 };
 
-export const Story: FC<PropsT> = (props) => {
+export const Story = (props: PropsT) => {
     const { caseStudy } = props;
 
     return (

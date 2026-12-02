@@ -1,7 +1,5 @@
 @use '@/styles/mixins' as *;
 
-@include keyframes(fade-up);
-
 @keyframes letter-rise {
     from {
         translate: 0 108%;
@@ -13,7 +11,7 @@
     justify-content: space-between;
     align-items: flex-start;
     margin: clamp(10px, 1.4vw, 22px) 0 0;
-    font: 300 clamp(64px, 20vw, 340px) / 0.86 var(--font-display);
+    font: 300 clamp(64px, 16vw, 340px) / 0.86 var(--font-display);
     letter-spacing: -0.04em;
 }
 

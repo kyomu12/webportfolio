@@ -1,12 +1,9 @@
-import type { FC } from 'react';
-
 import { SkeletonLines } from '../SkeletonLines';
 
 import styles from './PlayerMock.module.scss';
-
 const EPISODES_COUNT = 5;
 
-export const PlayerMock: FC = () => {
+export const PlayerMock = () => {
     return (
         <div className={styles.player}>
             <div className={styles.video}>
