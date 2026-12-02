@@ -1,8 +1,8 @@
+import { WorkCard } from './components/WorkCard';
+
 import { Section } from '@/components/Section';
 import type { SectionId } from '@/constants/sections';
 import { getProjects } from '@/lib/projects';
-
-import { WorkCard } from './components/WorkCard';
 
 type PropsT = {
     id: SectionId;

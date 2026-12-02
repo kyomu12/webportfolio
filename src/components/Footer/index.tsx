@@ -1,9 +1,9 @@
 import clsx from 'clsx';
-import Link from 'next/link';
-
-import { PROFILE } from '@/constants/profile';
 
 import styles from './Footer.module.scss';
+
+import { AppLink } from '@/components/AppLink';
+import { PROFILE } from '@/constants/profile';
 
 type PropsT = {
     linkHref: string;
@@ -19,7 +19,7 @@ export const Footer = (props: PropsT) => {
             <span>
                 © {new Date().getFullYear()} {PROFILE.name}
             </span>
-            <Link href={linkHref}>{linkLabel}</Link>
+            <AppLink href={linkHref}>{linkLabel}</AppLink>
         </footer>
     );
 };

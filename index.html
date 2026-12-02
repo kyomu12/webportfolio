@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
+        <title>Kyomu — портфолио</title>
+        <meta
+            name="description"
+            content="Frontend-разработчик: простые интерфейсы и понятный код."
+        />
+        <meta
+            name="theme-color"
+            media="(prefers-color-scheme: light)"
+            content="#ECEDEA"
+        />
+        <meta
+            name="theme-color"
+            media="(prefers-color-scheme: dark)"
+            content="#0E0F11"
+        />
+        <link
+            rel="icon"
+            href="/favicon.ico"
+            sizes="any"
+        />
+        <script>
+            try {
+                var root = document.documentElement;
+                var theme = localStorage.getItem('portfolio-theme');
+
+                if (theme) root.dataset.theme = theme;
+                if (sessionStorage.getItem('portfolio-intro-seen'))
+                    root.classList.add('intro-seen');
+            } catch {}
+        </script>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script
+            type="module"
+            src="/src/main.tsx"
+        ></script>
+    </body>
+</html>

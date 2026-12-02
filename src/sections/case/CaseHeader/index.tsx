@@ -1,12 +1,12 @@
 import clsx from 'clsx';
-import Link from 'next/link';
+import { Link } from 'react-router';
+
+import styles from './CaseHeader.module.scss';
 
 import { Icon } from '@/components/Icon';
 import { Logo } from '@/components/Logo';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { toTwoDigits } from '@/lib/format';
-
-import styles from './CaseHeader.module.scss';
 
 type PropsT = {
     number: number;
@@ -20,7 +20,7 @@ export const CaseHeader = (props: PropsT) => {
         <header className={clsx('container', styles.header)}>
             <Link
                 className={styles.back}
-                href="/#works-commercial"
+                to="/#works-commercial"
             >
                 <Icon name="arrowLeft" />
                 Все работы

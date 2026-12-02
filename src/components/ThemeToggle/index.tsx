@@ -1,8 +1,10 @@
-'use client';
-import { useTheme } from './hooks/useTheme';
+import { useSyncExternalStore } from 'react';
+
+import { isDarkTheme, subscribeToTheme, toggleTheme } from './theme';
 import styles from './ThemeToggle.module.scss';
+
 export const ThemeToggle = () => {
-    const { isDark, toggleTheme } = useTheme();
+    const isDark = useSyncExternalStore(subscribeToTheme, isDarkTheme, () => false);
 
     return (
         <button

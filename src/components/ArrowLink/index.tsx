@@ -1,11 +1,11 @@
 import clsx from 'clsx';
-import Link from 'next/link';
 import type { ReactNode } from 'react';
 
-import { Icon } from '@/components/Icon';
-import type { IconName } from '@/components/Icon/constants';
-
 import styles from './ArrowLink.module.scss';
+
+import { AppLink } from '@/components/AppLink';
+import { Icon } from '@/components/Icon';
+import type { IconName } from '@/components/Icon';
 
 type PropsT = {
     href: string;
@@ -19,7 +19,7 @@ export const ArrowLink = (props: PropsT) => {
     const { href, icon = 'arrowRight', external = false, className, children } = props;
 
     return (
-        <Link
+        <AppLink
             className={clsx(styles.link, className)}
             href={href}
             target={external ? '_blank' : undefined}
@@ -27,6 +27,6 @@ export const ArrowLink = (props: PropsT) => {
         >
             {children}
             <Icon name={icon} />
-        </Link>
+        </AppLink>
     );
 };

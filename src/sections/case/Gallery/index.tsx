@@ -1,9 +1,9 @@
 import clsx from 'clsx';
 
+import styles from './Gallery.module.scss';
+
 import { Screenshot } from '@/components/Screenshot';
 import type { Screen } from '@/lib/projects';
-
-import styles from './Gallery.module.scss';
 
 type PropsT = {
     projectTitle: string;

@@ -1,12 +1,12 @@
 import clsx from 'clsx';
 
+import styles from './CaseHero.module.scss';
+
 import { ArrowLink } from '@/components/ArrowLink';
 import { DemoAccess } from '@/components/DemoAccess';
 import { PROJECT_KIND_LABELS } from '@/constants/projectKinds';
 import { toTwoDigits } from '@/lib/format';
 import { type CaseStudy, getSiteLink, type Project } from '@/lib/projects';
-
-import styles from './CaseHero.module.scss';
 
 type PropsT = {
     number: number;

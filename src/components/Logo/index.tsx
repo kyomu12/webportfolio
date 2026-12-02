@@ -1,14 +1,14 @@
-import Link from 'next/link';
-
-import { PROFILE } from '@/constants/profile';
+import { Link } from 'react-router';
 
 import styles from './Logo.module.scss';
+
+import { PROFILE } from '@/constants/profile';
 
 export const Logo = () => {
     return (
         <Link
             className={styles.logo}
-            href="/"
+            to="/"
         >
             {PROFILE.name}
         </Link>

@@ -1,11 +1,12 @@
 import clsx from 'clsx';
 
+import styles from './Header.module.scss';
+
 import { Logo } from '@/components/Logo';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { SECTIONS } from '@/constants/sections';
 import { toTwoDigits } from '@/lib/format';
 
-import styles from './Header.module.scss';
 export const Header = () => {
     return (
         <header

@@ -1,6 +1,6 @@
-import { PROFILE } from '@/constants/profile';
-
 import styles from './HeroName.module.scss';
+
+import { PROFILE } from '@/constants/profile';
 
 export const HeroName = () => {
     return (

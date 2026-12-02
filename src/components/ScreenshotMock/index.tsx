@@ -1,7 +1,7 @@
-import type { MockName } from '@/constants/mocks';
-
 import { MOCK_SCREENS } from './constants';
 import styles from './ScreenshotMock.module.scss';
+
+import type { MockName } from '@/constants/mocks';
 
 type PropsT = {
     name: MockName;

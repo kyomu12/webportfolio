@@ -1,7 +1,4 @@
-export { getCasePage } from './getCasePage';
-export { getProjectLinks } from './getProjectLinks';
-export { getProjects } from './getProjects';
-export { getSiteLink } from './getSiteLink';
+export { getCasePage, getProjectLinks, getProjects, getSiteLink } from './projects';
 export type {
     CasePageData,
     CaseStudy,

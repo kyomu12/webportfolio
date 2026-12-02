@@ -1,7 +1,12 @@
-'use client';
-import { useLiveType } from './hooks/useLiveType';
+import { useEffect } from 'react';
+import { useLocation } from 'react-router';
+
+import { startLiveType } from './livetype';
+
 export const LiveType = () => {
-    useLiveType();
+    const { pathname } = useLocation();
+
+    useEffect(() => startLiveType(), [pathname]);
 
     return null;
 };

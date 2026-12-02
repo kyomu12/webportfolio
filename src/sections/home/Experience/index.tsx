@@ -1,8 +1,8 @@
-import { LiveWord } from '@/components/LiveWord';
+import styles from './Experience.module.scss';
+
+import { LiveWord } from '@/components/Live';
 import { Section } from '@/components/Section';
 import { EXPERIENCE } from '@/constants/experience';
-
-import styles from './Experience.module.scss';
 
 export const Experience = () => {
     return (

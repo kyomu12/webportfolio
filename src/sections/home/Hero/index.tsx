@@ -1,10 +1,10 @@
 import clsx from 'clsx';
 
-import { ArrowLink } from '@/components/ArrowLink';
-import { PROFILE } from '@/constants/profile';
-
 import { HeroName } from './components/HeroName';
 import styles from './Hero.module.scss';
+
+import { ArrowLink } from '@/components/ArrowLink';
+import { PROFILE } from '@/constants/profile';
 
 export const Hero = () => {
     return (

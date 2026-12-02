@@ -1,12 +1,31 @@
-'use client';
-import { PROFILE } from '@/constants/profile';
+import { useLayoutEffect } from 'react';
+import type { AnimationEvent } from 'react';
 
-import { useSkipSeenIntro } from './hooks/useSkipSeenIntro';
-import { rememberIntroSeen } from './lib/intro';
 import styles from './Preloader.module.scss';
 
+import { PROFILE } from '@/constants/profile';
+import { INTRO_SEEN_CLASS, STORAGE_KEYS } from '@/constants/storage';
+
+function skipIntroIfSeen() {
+    try {
+        if (sessionStorage.getItem(STORAGE_KEYS.introSeen)) {
+            document.documentElement.classList.add(INTRO_SEEN_CLASS);
+        }
+    } catch {}
+}
+
+function rememberIntroSeen(event: AnimationEvent<HTMLDivElement>) {
+    if (event.target !== event.currentTarget) return;
+
+    try {
+        sessionStorage.setItem(STORAGE_KEYS.introSeen, 'true');
+    } catch {}
+}
+
 export const Preloader = () => {
-    useSkipSeenIntro();
+    useLayoutEffect(() => {
+        skipIntroIfSeen();
+    }, []);
 
     return (
         <div

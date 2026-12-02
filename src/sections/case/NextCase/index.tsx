@@ -1,11 +1,11 @@
-import Link from 'next/link';
+import { Link } from 'react-router';
+
+import styles from './NextCase.module.scss';
 
 import { Footer } from '@/components/Footer';
 import { Icon } from '@/components/Icon';
-import { LiveLetters } from '@/components/LiveLetters';
+import { LiveLetters } from '@/components/Live';
 import type { NextCaseLink } from '@/lib/projects';
-
-import styles from './NextCase.module.scss';
 
 type PropsT = {
     link: NextCaseLink;
@@ -18,7 +18,7 @@ export const NextCase = (props: PropsT) => {
         <div className="container">
             <Link
                 className={styles.nextCase}
-                href={link.href}
+                to={link.href}
             >
                 <span className={styles.kicker}>
                     <span>Дальше</span>

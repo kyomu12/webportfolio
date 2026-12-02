@@ -1,7 +1,6 @@
 import { Fragment } from 'react';
 
-import { tokenizeCode } from '../../lib/tokenizeCode';
-
+import { tokenizeCode } from './code';
 import styles from './CodeSample.module.scss';
 
 type PropsT = {

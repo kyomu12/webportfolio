@@ -1,11 +1,11 @@
+import styles from './WorkCard.module.scss';
+
 import { ArrowLink } from '@/components/ArrowLink';
 import { DemoAccess } from '@/components/DemoAccess';
 import { Screenshot } from '@/components/Screenshot';
 import { PROJECT_KIND_LABELS } from '@/constants/projectKinds';
 import { toTwoDigits } from '@/lib/format';
 import { getProjectLinks, type Project } from '@/lib/projects';
-
-import styles from './WorkCard.module.scss';
 
 type PropsT = {
     project: Project;

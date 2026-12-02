@@ -1,10 +1,10 @@
+import styles from './Contact.module.scss';
+
 import { Footer } from '@/components/Footer';
 import { Icon } from '@/components/Icon';
-import { LiveLetters } from '@/components/LiveLetters';
+import { LiveLetters } from '@/components/Live';
 import { Section } from '@/components/Section';
 import { CONTACTS } from '@/constants/contacts';
-
-import styles from './Contact.module.scss';
 
 export const Contact = () => {
     return (

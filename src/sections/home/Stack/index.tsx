@@ -1,9 +1,9 @@
-import { LiveWord } from '@/components/LiveWord';
-import { Section } from '@/components/Section';
-import { CORE_STACK, LEARNING_NOW, STACK_COUNT, STACK_GROUPS } from '@/constants/stack';
-
 import { StackGroup } from './components/StackGroup';
 import styles from './Stack.module.scss';
+
+import { LiveWord } from '@/components/Live';
+import { Section } from '@/components/Section';
+import { CORE_STACK, LEARNING_NOW, STACK_COUNT, STACK_GROUPS } from '@/constants/stack';
 
 export const Stack = () => {
     return (

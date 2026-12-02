@@ -1,8 +1,8 @@
 import clsx from 'clsx';
 
-import type { DemoAccess as DemoAccessData } from '@/lib/projects';
-
 import styles from './DemoAccess.module.scss';
+
+import type { DemoAccess as DemoAccessData } from '@/lib/projects';
 
 type PropsT = {
     demo: DemoAccessData;

@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react';
 
-import { toTwoDigits } from '@/lib/format';
-
 import styles from './Chapter.module.scss';
+
+import { toTwoDigits } from '@/lib/format';
 
 type PropsT = {
     number: number;

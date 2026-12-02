@@ -1,11 +1,11 @@
 import clsx from 'clsx';
 
-import { toTwoDigits } from '@/lib/format';
-import type { CaseStudy } from '@/lib/projects';
-
 import { Chapter } from './components/Chapter';
 import { CodeSample } from './components/CodeSample';
 import styles from './Story.module.scss';
+
+import { toTwoDigits } from '@/lib/format';
+import type { CaseStudy } from '@/lib/projects';
 
 type PropsT = {
     caseStudy: CaseStudy;

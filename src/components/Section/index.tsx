@@ -1,11 +1,11 @@
 import clsx from 'clsx';
 import type { ReactNode } from 'react';
 
-import { LiveLetters } from '@/components/LiveLetters';
+import styles from './Section.module.scss';
+
+import { LiveLetters } from '@/components/Live';
 import { SECTIONS, type SectionId } from '@/constants/sections';
 import { toTwoDigits } from '@/lib/format';
-
-import styles from './Section.module.scss';
 
 type PropsT = {
     id: SectionId;

@@ -1,16 +1,30 @@
 import stylistic from '@stylistic/eslint-plugin';
-import { defineConfig, globalIgnores } from 'eslint/config';
-import nextVitals from 'eslint-config-next/core-web-vitals';
-import nextTs from 'eslint-config-next/typescript';
+import importPlugin from 'eslint-plugin-import';
+import react from 'eslint-plugin-react';
+import reactHooks from 'eslint-plugin-react-hooks';
 import prettier from 'eslint-config-prettier/flat';
+import tseslint from 'typescript-eslint';
 
-export default defineConfig([
-    ...nextVitals,
-    ...nextTs,
-    prettier,
+export default tseslint.config(
     {
+        ignores: ['.next/**', 'dist/**', 'dist-ssr/**', 'node_modules/**'],
+    },
+    ...tseslint.configs.recommended,
+    reactHooks.configs.flat.recommended,
+    {
+        files: ['**/*.{ts,tsx}'],
         plugins: {
             '@stylistic': stylistic,
+            import: importPlugin,
+            react,
+        },
+        languageOptions: {
+            parserOptions: {
+                ecmaFeatures: { jsx: true },
+            },
+        },
+        settings: {
+            react: { version: 'detect' },
         },
         rules: {
             curly: ['error', 'multi-line', 'consistent'],
@@ -58,16 +72,16 @@ export default defineConfig([
         },
     },
     {
-        files: ['src/app/**', '*.config.{ts,mjs}'],
+        files: ['*.config.{ts,mjs}'],
         rules: {
             'import/no-default-export': 'off',
         },
     },
     {
-        files: ['src/components/BeforePaintScript/index.tsx'],
+        files: ['scripts/**/*.ts'],
         rules: {
-            'react/no-danger': 'off',
+            'no-console': 'off',
         },
     },
-    globalIgnores(['.next/**', 'next-env.d.ts']),
-]);
+    prettier
+);

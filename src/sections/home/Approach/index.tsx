@@ -1,8 +1,8 @@
+import styles from './Approach.module.scss';
+
 import { Section } from '@/components/Section';
 import { APPROACH } from '@/constants/approach';
 import { toTwoDigits } from '@/lib/format';
-
-import styles from './Approach.module.scss';
 
 export const Approach = () => {
     return (

@@ -1,10 +1,10 @@
 import clsx from 'clsx';
 
+import styles from './Screenshot.module.scss';
+import { ScreenshotImage } from './ScreenshotImage';
+
 import { ScreenshotMock } from '@/components/ScreenshotMock';
 import type { Screen } from '@/lib/projects';
-
-import { ScreenshotImage } from './components/ScreenshotImage';
-import styles from './Screenshot.module.scss';
 
 type PropsT = {
     screen: Screen;
@@ -37,7 +37,6 @@ export const Screenshot = (props: PropsT) => {
                 <ScreenshotImage
                     src={screen.src}
                     alt={alt}
-                    sizes={fullWidth ? '100vw' : '(max-width: 900px) 100vw, 60vw'}
                 />
             )}
         </div>

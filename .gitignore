@@ -7,9 +7,12 @@
 # testing
 /coverage
 
-# next.js
-/.next/
-/out/
+# vite
+/dist/
+/dist-ssr/
+
+# generated content
+/src/content/generated.ts
 
 # production
 /build
